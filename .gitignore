@@ -1,0 +1,54 @@
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environment
+venv/
+.venv/
+env/
+ENV/
+
+# Model weights (large files)
+*.pt
+*.pth
+*.onnx
+
+# Dataset
+dataset/
+datasets/
+
+# Training results
+runs/
+results/
+traffic_project/
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# IDE settings
+.vscode/
+.idea/
+
+# Operating System
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Environment variables
+.env
+.env.*
+
+# Python packaging
+build/
+dist/
+*.egg-info/
