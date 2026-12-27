@@ -153,7 +153,7 @@ def load_model():
     if not os.path.exists(MODEL_PATH):
         raise FileNotFoundError(
             "best.pt not found. Please place best.pt "
-            "in the same folder as app.py."
+            "in the same folder as a app.py."
         )
 
     return YOLO(MODEL_PATH)
